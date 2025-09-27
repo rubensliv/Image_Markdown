@@ -1,0 +1,7 @@
+
+# Description:
+No centro da imagem, em plano médio, aparece um homem de meia-idade com cabelos curtos e grisalhos nas têmporas, barba também grisalha aparada e óculos de armação escura. Ele sorri amplamente, com os olhos bem abertos, transmitindo surpresa ou entusiasmo, enquanto segura as duas mãos abertas à frente do corpo, como se oferecesse ou equilibrasse algo. Veste uma camiseta laranja e está iluminado de forma direta, o que destaca o rosto e as mãos contra um fundo predominantemente escuro.
+
+À esquerda (do observador) flutua uma ilustração de cérebro colorido composta por fios e mechas que se enrolam em tons vibrantes — vermelho, rosa, roxo, azul, verde e amarelo — dando uma sensação de textura quase tridimensional e orgânica. Atrás desse cérebro há elementos gráficos translúcidos em forma de nuvem e uma malha de pontos conectados, sugerindo redes neurais ou conexões digitais; pequenas partículas brancas pontuam essa área, reforçando a ideia de energia ou atividade.
+
+À direita há outra representação cerebral, desta metade estilizada por contornos brancos e metade composta por engrenagens e círculos mecânicos sobre um fundo com degradês azul, roxo e verde. Essa combinação de formas orgânicas e componentes mecânicos cria um contraste visual claro entre criatividade e raciocínio técnico. No conjunto, a composição usa contraste de cores quentes e frias, elementos geométricos e partículas pontilhadas para transmitir uma mensagem visual dinâmica e tecnológica.
